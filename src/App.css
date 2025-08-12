@@ -1,0 +1,57 @@
+.search-box{
+    background: url("https://media.istockphoto.com/id/1247569904/vector/arrows-light-blue-abstract-futuristic-speed-on-black-background-vector-illustration.jpg?s=612x612&w=0&k=20&c=FsTw_Yq6QkfYQems8ysJtzE8kbMAR3x1_dv7TrwBqdI=");
+    padding: 50px 0;
+    background-position: bottom
+}
+.search-box input {
+    width: 100%;
+    padding: 9px;
+    border-radius: 30px;
+    outline: 0;
+    border: 0;
+    background: transparent;
+    border: 1px solid #1595cf;
+    color: #fff;
+}
+.filter-box{
+    background: #000;
+   
+    color: #dfdede;
+    padding-bottom: 30px;
+}
+.filter-list{
+    display: flex;
+    gap: 20px;
+    color:#dfdede;
+    
+}
+.filter-list label{
+    display: flex;
+    text-wrap: nowrap;
+    gap: 10px
+}
+.reset-button{
+background: #00BCD4;
+    color: #fff;
+    margin-top: 20px;
+    border: 0;
+    padding: 6px 20px;
+    border-radius: 2px;
+}
+.product-card{
+background: #efefef;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #efefef;
+    margin: 12px;
+    transition: all 0.4s ease-in-out;
+}
+.product-card:hover{
+    box-shadow: 0 10px 20px #9b9a9a;
+    cursor: pointer;
+}
+.product-list-area{
+    background: #e0e0e0;
+    margin-top: -21px;
+    padding-top: 17px;
+}

@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.fa-bars-staggered:hover{
+  cursor: pointer;
+}
+legend{
+  all : unset !important;
+  font-weight: 500 !important;
+  
+}
+fieldset{
+  border: 1px solid #e3e0e0 !important;
+  padding: 13px !important;
+  border-radius: 3px;
+ 
+ 
+}
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.text-bold{
+  font-weight: bold;
+}
+.border-bottom1{
+  border-bottom: 1px solid #cfcfcf !important
+}
+.dashboard-area{
+  display: flex;
+}
+.sidebar {
+    background: #e0e5e6;
+    /* padding: 9px;
+    padding-right: 18px; */
+    position: fixed;
+    width: 20%;
+    height: 100vh;
+    z-index: 2
+}
+.header-area{
+  display: flex;
+  justify-content: space-between;
+  background: #fff;
+  padding: 10px;
+  border-bottom: 1px solid #d6d5d5;
+
+}
+.main-content{
+  width: 100%;
+  background: #f9f9f9;
+  margin-left: 20%; 
+}
+.main-content .card-body{
+  background: #ebebeb;
+}
+.expand .main-content{
+  margin-left: 32px;
+}
+.expand .sidebar{
+   width: 33px;
+   overflow: hidden;
+   transition: all 0.4s ease-in-out;
+}
+canvas{
+      height: 400px !important;
+}
+.sidebar-list{
+  margin-left: 7px
+}
+.sidebar-list li a{
+  display: block;
+  padding: 4px 0;
+}
+.sidebar-list li a i{
+  margin-right: 8px;
+}
+.dropdown-1 i{
+  border-radius: 50%;
+}
+
+@media(max-width:767px){
+  .sidebar{
+    height: 100%;
+    width: 70%;
+    display: none;
+  }
+  .main-content{
+    margin-left: 0;
+  }
+  .expand .sidebar{
+    display: block;
+    width: 250px;
+  }
+
+}
